@@ -33,6 +33,13 @@ to run a container that will only shutdown when you stop `7777`.
 
 `7777 --forever`
 
+##### --remote-port
+
+The port to connect to on the database, if it is not its main port.
+For example, Babelfish for Aurora PostgreSQL uses the port 1433:
+
+`7777 --remote-port 1433`
+
 ##### --database
 
 Removes the interactive step of `7777` and automatically selects
