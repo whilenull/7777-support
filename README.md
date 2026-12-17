@@ -8,6 +8,8 @@ If you need to discuss a problem with a purchase or a license, contact us privat
 
 7777 is bundled as a self-contained binary.
 
+The changes of each version are listed in [the changelog](CHANGELOG.md).
+
 ### Linux
 
 Download and install the Linux binary in `/usr/local/bin`:
